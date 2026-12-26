@@ -43,7 +43,7 @@ To get started with my React Redux eCommerce website, follow these steps:
 1. Clone this repository to your local machine using Git.
 
    ```bash
-   git clone https://github.com/sksabbirhossain/megamart-ecommerce.git
+   git clone https://github.com/Filza-150/megamart-ecommerce.git
    ```
 
 2. Change to the project directory.
@@ -109,10 +109,10 @@ If you have any suggestions on what to improve this website, please make a issue
 
 This project is licensed under the [MIT License](LICENSE.md). Feel free to use, modify, and distribute it as per the terms of the license.
 
-Enjoy your shopping experience with my MegaMart E-commerce website! If you have any questions or encounter any issues, please create a issue or [contact me](https://www.linkedin.com/in/sk-sabbir-hossain/).
+Enjoy your shopping experience with my MegaMart E-commerce website! If you have any questions or encounter any issues, please create a issue or [contact me](https://www.linkedin.com/in/filza-naeem-2a414131a/).
 
 ## server side code is here.
 
 ```bash
-    https://github.com/sksabbirhossain/megamart-ecommerce-server.git
+    https://github.com/Filza-150/megamart-ecommerce.git
 ```
